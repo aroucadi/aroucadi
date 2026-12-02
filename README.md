@@ -1,5 +1,13 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Alaa Eddine Roucadi — Enterprise Transformation Consultant" src="assets/banner-dark.svg" width="100%">
+</picture>
+
+<br/><br/>
+
 # Alaa Eddine Roucadi
 ### Enterprise Transformation Consultant & Delivery Coach
 
