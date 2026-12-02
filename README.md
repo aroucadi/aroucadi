@@ -1,36 +1,91 @@
-### Alaa Eddine ROUCADI — Principal AI Systems Architect & Tooling Lead
+<div align="center">
 
-Architecting deterministic AI agent workflows, enterprise delivery governance, and high-craft developer tools in Casablanca.
+# Alaa Eddine Roucadi
+### Enterprise Delivery & AI Operating Model Transformation Lead
 
-[LinkedIn](https://linkedin.com/in/aroucadi) · [GitHub](https://github.com/aroucadi) · [X / Twitter](https://x.com/aroucadi) · [Email](mailto:contact@roucadi.com)
+<p align="center">
+  <em>Engineering autonomous multi-agent systems, DORA-resilient cloud architectures, and privacy-first local AI.</em>
+</p>
+
+[![Live Deployments](https://img.shields.io/badge/Google%20Cloud%20Run-Live%20Production-10B981?style=flat-square&logo=googlecloud&logoColor=white)](https://skillsup-workbench-592834219346.europe-west1.run.app)
+[![NVIDIA SkillEvaluator](https://img.shields.io/badge/NVIDIA%20SkillEvaluator-Dual%20100%2F100%20Grade%20A-76B900?style=flat-square&logo=nvidia)](https://github.com/aroucadi/claude_skills_up)
+[![Standard](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen?style=flat-square)](https://github.com/aroucadi/skill-forge)
+[![Open Source](https://img.shields.io/badge/Open%20Source-AGPL--3.0%20%7C%20MIT%20%7C%20Apache--2.0-blue?style=flat-square)](https://github.com/aroucadi)
+[![Automated Tests](https://img.shields.io/badge/Automated%20Tests-450%2B%20Passing-success?style=flat-square)](https://github.com/aroucadi/claude_skills_up)
+
+<p align="center">
+  <a href="https://linkedin.com/in/alaaeddineroucadi">LinkedIn</a> &bull;
+  <a href="https://x.com/AeRoucadi">X / Twitter (@AeRoucadi)</a> &bull;
+  <a href="mailto:alaaeddine.roucadi.pro@gmail.com">Email</a> &bull;
+  <a href="https://github.com/aroucadi">GitHub</a> &bull;
+  <a href="https://skillsup-workbench-592834219346.europe-west1.run.app">Live Cockpit</a> &bull;
+  <a href="https://aroucadi.github.io/claude_skills_up/">Live Studio</a>
+</p>
+
+</div>
 
 ---
 
-#### Core Engineering Pillars
+> [!NOTE]
+> **The Core Engineering Axiom:**  
+> **Pilots don't practice dual-engine failure on a live plane with 300 passengers; don't test agent reliability with prompt wishes in production.**  
+> Real agentic systems demand deterministic OS-level firewalls, local-first data sovereignty, and verifiable hypothesis gates before code is written.
 
-- **Autonomous Agent Engineering** — Authoring open-standard `SKILL.md` bundles, zero-dependency Python verification scripts, and multi-harness developer tooling.
-- **Enterprise Delivery Architecture** — Designing 7-layer regulated Jira governance pipelines, compliance workflows, and institutional Cadrage frameworks.
-- **Applied AI & Systems Simulation** — Building local flight simulators and ATS-gated contract intelligence engines running on zero-token-burn local runtimes.
+---
 
-#### Selected Open-Source Work
+### Signature Focus Pillars
 
-| Project | What It Solves | Stack |
+- **Governed AI Delivery & SDLC** &mdash; Architecting deterministic OS-level interlocks (`exit code 2` PreToolUse hooks), Atlassian Rovo agent workflows (cutting refinement cycle time by 35%), and Model Context Protocol (MCP) bridges connecting enterprise Jira Cloud specifications directly to developer IDEs.
+- **Enterprise Operating Models & Agile Scaling** &mdash; 10+ years scaling cross-functional delivery across 5 banking tribes (50+ engineers), Large-Scale Scrum (LeSS), SAFe, and flow telemetry via custom Jira Forge applications.
+- **Prudential AI Governance & FinOps** &mdash; Bridging COMEX strategy, DORA Article 28 multi-model redundancy, IAS 38 CapEx balance-sheet capitalization, and EU AI Act high-risk classification.
+
+---
+
+### Featured Flagship Platforms
+
+| Platform | Problem Solved & Core Mechanism | Stack & Verified Proof |
 | :--- | :--- | :--- |
-| **[`skillsup-workbench`](https://github.com/aroucadi/skillsup-workbench)** | Enterprise AI flight simulator for DORA failovers, red-teaming & FinOps CapEx math | `TypeScript` · `React` · `FinOps` |
-| **[`claude_skills_up`](https://github.com/aroucadi/claude_skills_up)** | NVIDIA-benchmarked (100/100 Grade A) deterministic AI agent defense skills | `JavaScript` · `SKILL.md` · `Agents` |
-| **[`skill-forge`](https://github.com/aroucadi/skill-forge)** | Open Agent Skills standard auditor, packaging engine, and ethical launch toolkit | `Python` · `Stdlib` · `CLI` |
-| **[`jira-onboarding`](https://github.com/aroucadi/jira-onboarding)** | 7-layer regulated Jira solution architecture and executive presentation engine | `Python` · `JQL` · `RBAC` |
-| **[`anti-generic-ux`](https://github.com/aroucadi/anti-generic-ux)** | Anti-Generic UI/UX framework enforcing radical design divergence over AI slop | `Python` · `Stitch` · `Tailwind` |
-| **[`apex-radar`](https://github.com/aroucadi/apex-radar)** | Self-hosted ATS contract intelligence engine with deterministic B2B gating | `Python` · `FastAPI` · `ATS API` |
-
-#### Verified Technical Stack
-
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | Python · TypeScript · JavaScript · SQL · Bash |
-| **AI & Multi-Agent** | Open Agent Skills Standard (`SKILL.md`) · Vertex AI · Gemini CLI · Claude Code · MCP |
-| **Cloud & Delivery** | Google Cloud (Cloud Run) · Docker · GitHub Actions · Jira Cloud REST API |
+| **[`claude_skills_up`](https://github.com/aroucadi/claude_skills_up)** | Deterministic AI agent defense skills & interactive combat studio halting rogue tool calls before execution. | `JavaScript` &middot; `OS Hooks` &middot; **341 Tests Passed** &middot; **NVIDIA 100/100 Grade A** &middot; [Live Studio](https://aroucadi.github.io/claude_skills_up/) |
+| **[`skillsup-workbench`](https://github.com/aroucadi/skillsup-workbench)** | In-browser enterprise AI flight simulator practicing DORA failovers and IAS 38 CapEx FinOps balance-sheet math. | `TypeScript` &middot; `Next.js` &middot; `Cloud Run` &middot; **NVIDIA 100/100 Grade A** &middot; [Live Cockpit](https://skillsup-workbench-592834219346.europe-west1.run.app) |
+| **[`career_os`](https://github.com/aroucadi/career_os)** | Privacy-first local AI career operating system auditing ATS gaps, tailoring STAR bullets, and simulating interviews. | `Python` &middot; `FastAPI` &middot; `Ollama (Gemma 3)` &middot; `SQLite WAL` &middot; **AGPL-3.0** |
+| **[`apex-radar`](https://github.com/aroucadi/apex-radar)** | Autonomous contract intelligence cockpit scanning Swiss/DACH and UK markets for senior consulting mandates. | `Python` &middot; `Cloud Run` &middot; `Firestore` &middot; `Cloud Scheduler` &middot; **41 Pytests** &middot; [Live Terminal](https://apex-radar-app-592834219346.us-central1.run.app) |
 
 ---
 
-*Open to technical advisory, enterprise AI workflow architecture, and open-source collaboration — reach out on [LinkedIn](https://linkedin.com/in/aroucadi) or via [email](mailto:contact@roucadi.com).*
+### The Autonomous Agent Skills Suite
+
+Every skill adheres strictly to the **Open Agent Skills Standard** (`SKILL.md`, bounded tokens `< 500` lines, zero-dependency Python 3 stdlib verification scripts, reproducible VHS terminal tapes, and 60-second 1-command installation) across Google Antigravity, Claude Code, Gemini CLI, Cursor, and Windsurf.
+
+| Domain | Repository | Core Mechanism | Deterministic Quality Gate |
+| :--- | :--- | :--- | :--- |
+| **Meta-Tool** | **[`skill-forge`](https://github.com/aroucadi/skill-forge)** | Package, lint, and audit agent skills | `python scripts/audit_skill_repo.py` |
+| **Strategy** | **[`product-shaper`](https://github.com/aroucadi/product-shaper)** | Shape Up appetites, breadboarding, and DHM moats | `python scripts/audit_pitch_scope.py` |
+| **Validation** | **[`lean-startup`](https://github.com/aroucadi/lean-startup)** | Build-Measure-Learn loops and LOFA risk scoring | `python scripts/audit_mvp_scope.py` |
+| **Interface** | **[`anti-generic-ux`](https://github.com/aroucadi/anti-generic-ux)** | Anti-AI-slop design manifesto & 2-stage experience design | `python scripts/audit_ui_slop.py` |
+| **Activation** | **[`onboarding-excellence`](https://github.com/aroucadi/onboarding-excellence)** | Reforge growth loops (Setup &rarr; Aha &rarr; Habit) | `python scripts/check_funnel_events.py` |
+| **Compute** | **[`remote-processing`](https://github.com/aroucadi/remote-processing)** | 4-tier waterfall fallback to Cloud Run & Vertex AI | `python scripts/verify_remote_processing.py` |
+| **Enterprise** | **[`jira-onboarding`](https://github.com/aroucadi/jira-onboarding)** | 7-layer blueprints and regulated MOA/MOE workflows | `python scripts/audit_jira_blueprint.py` |
+| **Governance** | **[`microsaas-hub`](https://github.com/aroucadi/microsaas-hub)** | 4D evidence evaluation and 9-tier autonomy router | `python scripts/verify_microsaas_hub.py` |
+
+---
+
+### Evidence-Backed Technical Stack
+
+| Area | Technologies Verified Across Repositories |
+| :--- | :--- |
+| **AI & Autonomous Agents** | Model Context Protocol (MCP) &middot; Atlassian Rovo &middot; Open Agent Skills (`SKILL.md`) &middot; Vertex AI &middot; Claude Code &middot; Ollama Local LLMs &middot; Prompt Red-Teaming |
+| **Cloud & Distributed Backend** | Google Cloud Run &middot; Cloud Build &middot; Firestore &middot; Docker Compose &middot; Python &middot; FastAPI &middot; SQLite WAL &middot; REST / GraphQL APIs |
+| **Frontend & Design Craft** | Next.js 14/16 &middot; React 18/19 &middot; TypeScript &middot; Vite &middot; Tailwind CSS &middot; Framer Motion &middot; Web Audio API &middot; Stitch MCP Prototyping |
+| **Delivery & Enterprise Governance** | DORA Art. 28 Compliance &middot; IAS 38 CapEx Modeling &middot; LeSS / SAFe Agile Scaling &middot; Jira Forge App Development &middot; CI/CD Quality Gates |
+
+---
+
+### Enterprise Track Record & Credentials
+
+- **Tier-1 Banking AI Center of Excellence:** Spearheaded AI enablement and Rovo prompt engineering across 6 squads (40+ engineers & Product Owners), reaching an 85% sustained active adoption rate.
+- **Alignify (Jira Forge):** Built and deployed custom portfolio dependency mapping application for cross-tribe delivery tracking across 50+ engineers.
+- **Academic Foundation:** Software Engineering Degree from INSA Toulouse &middot; Master 2 in IT Management from IAE Lyon.
+
+---
+
+*Available for enterprise AI transformation mandates, fractional advisory, and systems architecture across Europe, Switzerland, and the GCC. Reach out via [LinkedIn](https://linkedin.com/in/alaaeddineroucadi), [X / Twitter (@AeRoucadi)](https://x.com/AeRoucadi), or [email](mailto:alaaeddine.roucadi.pro@gmail.com).*
