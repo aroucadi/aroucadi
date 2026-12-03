@@ -16,9 +16,10 @@
 </p>
 
 [![Live Deployments](https://img.shields.io/badge/Google%20Cloud%20Run-Live%20Production-10B981?style=flat-square&logo=googlecloud&logoColor=white)](https://skillsup-workbench-592834219346.europe-west1.run.app)
-[![NVIDIA SkillEvaluator](https://img.shields.io/badge/NVIDIA%20SkillEvaluator-Triple%20100%2F100%20Grade%20A-76B900?style=flat-square&logo=nvidia)](https://github.com/aroucadi/openai_skills_up)
+[![NVIDIA Grade A: Claude](https://img.shields.io/badge/NVIDIA%20Grade%20A-Claude%20Skills-76B900?style=flat-square&logo=nvidia)](https://github.com/aroucadi/claude_skills_up)
+[![NVIDIA Grade A: OpenAI](https://img.shields.io/badge/NVIDIA%20Grade%20A-OpenAI%20Skills-76B900?style=flat-square&logo=nvidia)](https://github.com/aroucadi/openai_skills_up)
 [![Standard](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen?style=flat-square)](https://github.com/aroucadi/skill-forge)
-[![Open Source](https://img.shields.io/badge/Open%20Source-AGPL--3.0%20%7C%20MIT%20%7C%20Apache--2.0-blue?style=flat-square)](https://github.com/aroucadi)
+[![Open Source](https://img.shields.io/badge/Open%20Source-AGPL--3.0%20%7C%20MIT-blue?style=flat-square)](https://github.com/aroucadi)
 [![Automated Tests](https://img.shields.io/badge/Automated%20Tests-450%2B%20Passing-success?style=flat-square)](https://github.com/aroucadi/claude_skills_up)
 
 <p align="center">
@@ -27,7 +28,8 @@
   <a href="mailto:alaaeddine.roucadi.pro@gmail.com">Email</a> &bull;
   <a href="https://github.com/aroucadi">GitHub</a> &bull;
   <a href="https://skillsup-workbench-592834219346.europe-west1.run.app">Live Cockpit</a> &bull;
-  <a href="https://aroucadi.github.io/claude_skills_up/">Live Studio</a>
+  <a href="https://aroucadi.github.io/claude_skills_up/">Claude Studio</a> &bull;
+  <a href="https://github.com/aroucadi/openai_skills_up">OpenAI Simulator</a>
 </p>
 
 </div>
@@ -71,6 +73,7 @@ Every skill adheres strictly to the **Open Agent Skills Standard** (`SKILL.md`, 
 | Domain | Repository | Core Mechanism | Deterministic Quality Gate |
 | :--- | :--- | :--- | :--- |
 | **Simulation** | **[`openai_skills_up`](https://github.com/aroucadi/openai_skills_up)** | Adversarial agent flight simulator, schema drift & infinite loop governors | `python tests/eval_nvidia_criteria.py` |
+| **Agent Defense** | **[`claude_skills_up`](https://github.com/aroucadi/claude_skills_up)** | Deterministic PreToolUse exit code 2 OS hooks & prompt injection interlocks | `node scripts/smoke-test.mjs` |
 | **Meta-Tool** | **[`skill-forge`](https://github.com/aroucadi/skill-forge)** | Package, lint, and audit agent skills | `python scripts/audit_skill_repo.py` |
 | **Enterprise** | **[`jira-onboarding`](https://github.com/aroucadi/jira-onboarding)** | 7-layer blueprints and regulated MOA/MOE workflows | `python scripts/audit_jira_blueprint.py` |
 | **Strategy** | **[`product-shaper`](https://github.com/aroucadi/product-shaper)** | Shape Up appetites, breadboarding, and DHM moats | `python scripts/audit_pitch_scope.py` |
