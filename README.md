@@ -29,7 +29,7 @@
   <a href="https://github.com/aroucadi">GitHub</a> &bull;
   <a href="https://skillsup-workbench-592834219346.europe-west1.run.app">Live Cockpit</a> &bull;
   <a href="https://aroucadi.github.io/claude_skills_up/">Claude Studio</a> &bull;
-  <a href="https://github.com/aroucadi/openai_skills_up">OpenAI Simulator</a>
+  <a href="https://aroucadi.github.io/openai_skills_up/">OpenAI Simulator</a>
 </p>
 
 </div>
@@ -59,7 +59,7 @@
 | Platform | Problem Solved & Core Mechanism | Stack & Verified Proof |
 | :--- | :--- | :--- |
 | **[`skillsup-workbench`](https://github.com/aroucadi/skillsup-workbench)** | In-browser enterprise AI flight simulator practicing DORA failovers and IAS 38 CapEx FinOps balance-sheet math. | `TypeScript` &middot; `Next.js` &middot; `Cloud Run` &middot; **NVIDIA 100/100 Grade A** &middot; [Live Cockpit](https://skillsup-workbench-592834219346.europe-west1.run.app) |
-| **[`openai_skills_up`](https://github.com/aroucadi/openai_skills_up)** | In-browser adversarial agent flight simulator & guardrail loot drops halting runaway loops and schema drift. | `Vite` &middot; `React` &middot; `Python stdlib` &middot; **NVIDIA 100/100 Grade A** &middot; **MIT** &middot; [Repository](https://github.com/aroucadi/openai_skills_up) |
+| **[`openai_skills_up`](https://github.com/aroucadi/openai_skills_up)** | In-browser adversarial agent flight simulator & guardrail loot drops halting runaway loops and schema drift. | `Vite` &middot; `React` &middot; `Python stdlib` &middot; **NVIDIA 100/100 Grade A** &middot; **MIT** &middot; [Live Cockpit](https://aroucadi.github.io/openai_skills_up/) |
 | **[`claude_skills_up`](https://github.com/aroucadi/claude_skills_up)** | Deterministic AI agent defense skills & interactive combat studio halting rogue tool calls before execution. | `JavaScript` &middot; `OS Hooks` &middot; **341 Tests Passed** &middot; **NVIDIA 100/100 Grade A** &middot; [Live Studio](https://aroucadi.github.io/claude_skills_up/) |
 | **[`career_os`](https://github.com/aroucadi/career_os)** | Privacy-first local AI career operating system auditing ATS gaps, tailoring STAR bullets, and simulating interviews. | `Python` &middot; `FastAPI` &middot; `Ollama (Gemma 3)` &middot; `SQLite WAL` &middot; **AGPL-3.0** |
 | **[`apex-radar`](https://github.com/aroucadi/apex-radar)** | Autonomous contract intelligence cockpit scanning Swiss/DACH and UK markets for senior consulting mandates. | `Python` &middot; `Cloud Run` &middot; `Firestore` &middot; `Cloud Scheduler` &middot; **41 Pytests** &middot; [Live Terminal](https://apex-radar-app-592834219346.us-central1.run.app) |
