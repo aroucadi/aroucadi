@@ -16,7 +16,7 @@
 </p>
 
 [![Live Deployments](https://img.shields.io/badge/Google%20Cloud%20Run-Live%20Production-10B981?style=flat-square&logo=googlecloud&logoColor=white)](https://skillsup-workbench-592834219346.europe-west1.run.app)
-[![NVIDIA SkillEvaluator](https://img.shields.io/badge/NVIDIA%20SkillEvaluator-Dual%20100%2F100%20Grade%20A-76B900?style=flat-square&logo=nvidia)](https://github.com/aroucadi/claude_skills_up)
+[![NVIDIA SkillEvaluator](https://img.shields.io/badge/NVIDIA%20SkillEvaluator-Triple%20100%2F100%20Grade%20A-76B900?style=flat-square&logo=nvidia)](https://github.com/aroucadi/openai_skills_up)
 [![Standard](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen?style=flat-square)](https://github.com/aroucadi/skill-forge)
 [![Open Source](https://img.shields.io/badge/Open%20Source-AGPL--3.0%20%7C%20MIT%20%7C%20Apache--2.0-blue?style=flat-square)](https://github.com/aroucadi)
 [![Automated Tests](https://img.shields.io/badge/Automated%20Tests-450%2B%20Passing-success?style=flat-square)](https://github.com/aroucadi/claude_skills_up)
@@ -57,6 +57,7 @@
 | Platform | Problem Solved & Core Mechanism | Stack & Verified Proof |
 | :--- | :--- | :--- |
 | **[`skillsup-workbench`](https://github.com/aroucadi/skillsup-workbench)** | In-browser enterprise AI flight simulator practicing DORA failovers and IAS 38 CapEx FinOps balance-sheet math. | `TypeScript` &middot; `Next.js` &middot; `Cloud Run` &middot; **NVIDIA 100/100 Grade A** &middot; [Live Cockpit](https://skillsup-workbench-592834219346.europe-west1.run.app) |
+| **[`openai_skills_up`](https://github.com/aroucadi/openai_skills_up)** | In-browser adversarial agent flight simulator & guardrail loot drops halting runaway loops and schema drift. | `Vite` &middot; `React` &middot; `Python stdlib` &middot; **NVIDIA 100/100 Grade A** &middot; **MIT** &middot; [Repository](https://github.com/aroucadi/openai_skills_up) |
 | **[`claude_skills_up`](https://github.com/aroucadi/claude_skills_up)** | Deterministic AI agent defense skills & interactive combat studio halting rogue tool calls before execution. | `JavaScript` &middot; `OS Hooks` &middot; **341 Tests Passed** &middot; **NVIDIA 100/100 Grade A** &middot; [Live Studio](https://aroucadi.github.io/claude_skills_up/) |
 | **[`career_os`](https://github.com/aroucadi/career_os)** | Privacy-first local AI career operating system auditing ATS gaps, tailoring STAR bullets, and simulating interviews. | `Python` &middot; `FastAPI` &middot; `Ollama (Gemma 3)` &middot; `SQLite WAL` &middot; **AGPL-3.0** |
 | **[`apex-radar`](https://github.com/aroucadi/apex-radar)** | Autonomous contract intelligence cockpit scanning Swiss/DACH and UK markets for senior consulting mandates. | `Python` &middot; `Cloud Run` &middot; `Firestore` &middot; `Cloud Scheduler` &middot; **41 Pytests** &middot; [Live Terminal](https://apex-radar-app-592834219346.us-central1.run.app) |
@@ -69,6 +70,7 @@ Every skill adheres strictly to the **Open Agent Skills Standard** (`SKILL.md`, 
 
 | Domain | Repository | Core Mechanism | Deterministic Quality Gate |
 | :--- | :--- | :--- | :--- |
+| **Simulation** | **[`openai_skills_up`](https://github.com/aroucadi/openai_skills_up)** | Adversarial agent flight simulator, schema drift & infinite loop governors | `python tests/eval_nvidia_criteria.py` |
 | **Meta-Tool** | **[`skill-forge`](https://github.com/aroucadi/skill-forge)** | Package, lint, and audit agent skills | `python scripts/audit_skill_repo.py` |
 | **Enterprise** | **[`jira-onboarding`](https://github.com/aroucadi/jira-onboarding)** | 7-layer blueprints and regulated MOA/MOE workflows | `python scripts/audit_jira_blueprint.py` |
 | **Strategy** | **[`product-shaper`](https://github.com/aroucadi/product-shaper)** | Shape Up appetites, breadboarding, and DHM moats | `python scripts/audit_pitch_scope.py` |
