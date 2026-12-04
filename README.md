@@ -2,7 +2,7 @@
 
 # aroucadi
 
-> Executive Digital Badge & Profile Homepage of Alaa Eddine Roucadi — Enterprise Transformation Consultant. · **15+ YEARS EXP** · 16 REPOSITORIES · **7 HARNESSES** · ENTERPRISE TRANSFORMATION · AGENTIC AI ARCHITECTURE.
+> Executive Digital Badge & Profile Homepage of Alaa Eddine Roucadi — Enterprise Transformation Consultant &amp; Agentic Systems Architect. · **15+ YEARS EXP** · 17 REPOSITORIES · **8 HARNESSES** · ENTERPRISE HARNESS ENGINEERING · AGENTIC AI DEFENSE.
 
 Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — Enterprise Transformation & Agentic Delivery Systems.
 
@@ -45,6 +45,7 @@ Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — En
 
 | Platform | Problem Solved & Core Mechanism | Stack & Verified Proof |
 | :--- | :--- | :--- |
+| **[`harness-armor`](https://github.com/aroucadi/harness-armor)** | Deterministic PreToolUse OS interlocks & secret custody engine for OpenWorker and universal agent harnesses. | `Node.js` &middot; `OpenWorker SDK` &middot; `Rust/TS` &middot; **100% Tests Passed** &middot; **MIT** &middot; [Repository](https://github.com/aroucadi/harness-armor) |
 | **[`flow-atelier`](https://github.com/aroucadi/flow-atelier)** | Multi-harness engineering delivery flow telemetry, orbital squad constellation, and blame-free coaching dispatch studio. | `Python` &middot; `Antigravity Plugin` &middot; `Claude Code` &middot; `Codex` &middot; **MIT** &middot; [Repository](https://github.com/aroucadi/flow-atelier) |
 | **[`skillsup-workbench`](https://github.com/aroucadi/skillsup-workbench)** | In-browser enterprise AI flight simulator practicing DORA failovers and IAS 38 CapEx FinOps balance-sheet math. | `TypeScript` &middot; `Next.js` &middot; `Cloud Run` &middot; **NVIDIA 100/100 Grade A** &middot; [Live Cockpit](https://skillsup-workbench-592834219346.europe-west1.run.app) |
 | **[`openai_skills_up`](https://github.com/aroucadi/openai_skills_up)** | In-browser adversarial agent flight simulator & guardrail loot drops halting runaway loops and schema drift. | `Vite` &middot; `React` &middot; `Python stdlib` &middot; **NVIDIA 100/100 Grade A** &middot; **MIT** &middot; [Live Cockpit](https://aroucadi.github.io/openai_skills_up/) |
@@ -56,10 +57,11 @@ Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — En
 
 ### The Autonomous Agent Skills Suite
 
-Every skill adheres strictly to the **Open Agent Skills Standard** (`SKILL.md`, bounded tokens `< 500` lines, zero-dependency Python 3 stdlib verification scripts, reproducible VHS terminal tapes, and 60-second 1-command installation) across Google Antigravity, Claude Code, Gemini CLI, Cursor, and Windsurf.
+Every skill adheres strictly to the **Open Agent Skills Standard** (`SKILL.md`, bounded tokens `< 500` lines, zero-dependency Python 3 stdlib verification scripts, reproducible VHS terminal tapes, and 60-second 1-command installation) across OpenWorker Harness SDK, Google Antigravity, Claude Code, Gemini CLI, Cursor, Windsurf, and OpenAI Codex.
 
 | Domain | Repository | Core Mechanism | Deterministic Quality Gate |
 | :--- | :--- | :--- | :--- |
+| **Agent Harness** | **[`harness-armor`](https://github.com/aroucadi/harness-armor)** | Deterministic PreToolUse exit code 2 OS hooks, secret quarantine & OpenWorker adapter | `npm test` &middot; `python scripts/verify_armor.py` |
 | **Delivery Flow** | **[`flow-radar`](https://github.com/aroucadi/flow-radar)** | Systemic bottleneck diagnostics, aging WIP gauges, and blame-free coaching interventions | `python tests/test_radar.py` |
 | **Simulation** | **[`openai_skills_up`](https://github.com/aroucadi/openai_skills_up)** | Adversarial agent flight simulator, schema drift & infinite loop governors | `python tests/eval_nvidia_criteria.py` |
 | **Agent Defense** | **[`claude_skills_up`](https://github.com/aroucadi/claude_skills_up)** | Deterministic PreToolUse exit code 2 OS hooks & prompt injection interlocks | `node scripts/smoke-test.mjs` |
@@ -96,13 +98,16 @@ Every skill adheres strictly to the **Open Agent Skills Standard** (`SKILL.md`, 
 
 ### Quickstart & Installation
 
-Install any skill directly into your agentic workspace in seconds:
+Install any skill or harness guardrail directly into your agentic workspace in seconds:
 
 ```bash
-# Clone the complete autonomous agent skills suite
+# 1. Audit your agent harness & PreToolUse interlocks
+npx @aroucadi/harness-armor audit .
+
+# 2. Clone the complete autonomous agent skills suite
 git clone https://github.com/aroucadi/skill-forge.git
 
-# Verify and audit all installed skills deterministically
+# 3. Verify and audit all installed skills deterministically
 python skill-forge/scripts/audit_skill_repo.py .
 ```
 
