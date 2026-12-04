@@ -120,4 +120,4 @@ python skill-forge/scripts/audit_skill_repo.py .
 
 ---
 
-*Available for enterprise transformation consulting, agile & product coaching, and AI operating model enablement across Europe, Switzerland, and the GCC. Reach out via [LinkedIn](https://linkedin.com/in/alaaeddineroucadi), [X / Twitter (@AeRoucadi)](https://x.com/AeRoucadi), or [email](mailto:alaaeddine.roucadi.pro@gmail.com).*
+*Available for enterprise transformation consulting, agile & product coaching, and AI operating model enablement across Europe, Switzerland, and the GCC. Reach out via [LinkedIn](https://www.linkedin.com/in/aroucadi/), [X / Twitter (@AeRoucadi)](https://x.com/AeRoucadi), or [email](mailto:alaaeddine.roucadi.pro@gmail.com).*
