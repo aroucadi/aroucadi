@@ -101,8 +101,8 @@ Every skill adheres strictly to the **Open Agent Skills Standard** (`SKILL.md`, 
 Install any skill or harness guardrail directly into your agentic workspace in seconds:
 
 ```bash
-# 1. Audit your agent harness & PreToolUse interlocks
-npx @aroucadi/harness-armor audit .
+# 1. Audit your agent harness & PreToolUse interlocks (Instant 1-command check)
+npx github:aroucadi/harness-armor audit .
 
 # 2. Clone the complete autonomous agent skills suite
 git clone https://github.com/aroucadi/skill-forge.git
