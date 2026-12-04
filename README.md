@@ -7,8 +7,8 @@
 Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — Enterprise Transformation & Agentic Delivery Systems.
 
 <p align="center">
-  <a href="https://github.com/aroucadi/aroucadi/actions">
-    <img src="https://img.shields.io/badge/CI-Passing-f59e0b?style=flat-square" alt="CI" />
+  <a href="https://github.com/aroucadi/aroucadi/actions/workflows/audit.yml">
+    <img src="https://github.com/aroucadi/aroucadi/actions/workflows/audit.yml/badge.svg" alt="Audit" />
   </a>
   <a href="https://github.com/aroucadi/aroucadi/releases">
     <img src="https://img.shields.io/badge/Release-v1.2.0-38bdf8?style=flat-square" alt="Release" />
