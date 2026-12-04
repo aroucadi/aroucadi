@@ -1,40 +1,25 @@
-<div align="center">
+![aroucadi banner](assets/banner-v2.svg)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Alaa Eddine Roucadi — Enterprise Transformation Consultant" src="assets/banner-dark.svg" width="100%">
-</picture>
+# aroucadi
 
-<br/><br/>
+> Executive Digital Badge & Profile Homepage of Alaa Eddine Roucadi — Enterprise Transformation Consultant. · **15+ YEARS EXP** · 16 REPOSITORIES · **7 HARNESSES** · ENTERPRISE TRANSFORMATION · AGENTIC AI ARCHITECTURE.
 
-# Alaa Eddine Roucadi
-### Enterprise Transformation Consultant & Delivery Coach
+Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — Enterprise Transformation & Agentic Delivery Systems.
 
 <p align="center">
-  <em>Driving organizational & delivery transformation across Tech, Cloud Architecture, Agile Scaling, Product Strategy, and Applied AI.</em>
+  <a href="https://github.com/aroucadi/aroucadi/actions">
+    <img src="https://img.shields.io/badge/CI-Passing-f59e0b?style=flat-square" alt="CI" />
+  </a>
+  <a href="https://github.com/aroucadi/aroucadi/releases">
+    <img src="https://img.shields.io/badge/Release-v1.2.0-38bdf8?style=flat-square" alt="Release" />
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-f6b44b?style=flat-square" alt="License" />
+  </a>
+  <a href="https://github.com/aroucadi/aroucadi">
+    <img src="https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Codex-brightgreen?style=flat-square" alt="Harnesses" />
+  </a>
 </p>
-
-[![Live Deployments](https://img.shields.io/badge/Google%20Cloud%20Run-Live%20Production-10B981?style=flat-square&logo=googlecloud&logoColor=white)](https://skillsup-workbench-592834219346.europe-west1.run.app)
-[![Antigravity Plugin: Flow Atelier](https://img.shields.io/badge/Antigravity%20Plugin-Flow%20Atelier-00f2fe?style=flat-square&logo=google)](https://github.com/aroucadi/flow-atelier)
-[![NVIDIA Grade A: Claude](https://img.shields.io/badge/NVIDIA%20Grade%20A-Claude%20Skills-76B900?style=flat-square&logo=nvidia)](https://github.com/aroucadi/claude_skills_up)
-[![NVIDIA Grade A: OpenAI](https://img.shields.io/badge/NVIDIA%20Grade%20A-OpenAI%20Skills-76B900?style=flat-square&logo=nvidia)](https://github.com/aroucadi/openai_skills_up)
-[![Standard](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen?style=flat-square)](https://github.com/aroucadi/skill-forge)
-[![Open Source](https://img.shields.io/badge/Open%20Source-AGPL--3.0%20%7C%20MIT-blue?style=flat-square)](https://github.com/aroucadi)
-[![Automated Tests](https://img.shields.io/badge/Automated%20Tests-450%2B%20Passing-success?style=flat-square)](https://github.com/aroucadi/claude_skills_up)
-
-<p align="center">
-  <a href="https://linkedin.com/in/alaaeddineroucadi">LinkedIn</a> &bull;
-  <a href="https://x.com/AeRoucadi">X / Twitter (@AeRoucadi)</a> &bull;
-  <a href="mailto:alaaeddine.roucadi.pro@gmail.com">Email</a> &bull;
-  <a href="https://github.com/aroucadi">GitHub</a> &bull;
-  <a href="https://github.com/aroucadi/flow-atelier">Flow Atelier</a> &bull;
-  <a href="https://skillsup-workbench-592834219346.europe-west1.run.app">Live Cockpit</a> &bull;
-  <a href="https://aroucadi.github.io/claude_skills_up/">Claude Studio</a> &bull;
-  <a href="https://aroucadi.github.io/openai_skills_up/">OpenAI Simulator</a>
-</p>
-
-</div>
 
 ---
 
@@ -106,6 +91,27 @@ Every skill adheres strictly to the **Open Agent Skills Standard** (`SKILL.md`, 
 - **Alignify (Jira Forge):** Built and deployed custom portfolio dependency mapping application for cross-tribe delivery tracking across 50+ engineers.
 - **Enterprise Delivery Coaching:** 10+ years coaching cross-functional engineering tribes in Société Générale, BPCE, and Crédit Agricole.
 - **Academic Foundation:** Software Engineering Degree from INSA Toulouse &middot; Master 2 in IT Management from IAE Lyon.
+
+---
+
+### Quickstart & Installation
+
+Install any skill directly into your agentic workspace in seconds:
+
+```bash
+# Clone the complete autonomous agent skills suite
+git clone https://github.com/aroucadi/skill-forge.git
+
+# Verify and audit all installed skills deterministically
+python skill-forge/scripts/audit_skill_repo.py .
+```
+
+---
+
+### Contributing & License
+
+- **Contributing:** Feedback, pull requests, and architectural discussions are welcome. Please refer to individual repositories or open an issue.
+- **License:** Open source under the [MIT License](LICENSE).
 
 ---
 
