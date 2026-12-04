@@ -16,6 +16,7 @@
 </p>
 
 [![Live Deployments](https://img.shields.io/badge/Google%20Cloud%20Run-Live%20Production-10B981?style=flat-square&logo=googlecloud&logoColor=white)](https://skillsup-workbench-592834219346.europe-west1.run.app)
+[![Antigravity Plugin: Flow Atelier](https://img.shields.io/badge/Antigravity%20Plugin-Flow%20Atelier-00f2fe?style=flat-square&logo=google)](https://github.com/aroucadi/flow-atelier)
 [![NVIDIA Grade A: Claude](https://img.shields.io/badge/NVIDIA%20Grade%20A-Claude%20Skills-76B900?style=flat-square&logo=nvidia)](https://github.com/aroucadi/claude_skills_up)
 [![NVIDIA Grade A: OpenAI](https://img.shields.io/badge/NVIDIA%20Grade%20A-OpenAI%20Skills-76B900?style=flat-square&logo=nvidia)](https://github.com/aroucadi/openai_skills_up)
 [![Standard](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen?style=flat-square)](https://github.com/aroucadi/skill-forge)
@@ -27,6 +28,7 @@
   <a href="https://x.com/AeRoucadi">X / Twitter (@AeRoucadi)</a> &bull;
   <a href="mailto:alaaeddine.roucadi.pro@gmail.com">Email</a> &bull;
   <a href="https://github.com/aroucadi">GitHub</a> &bull;
+  <a href="https://github.com/aroucadi/flow-atelier">Flow Atelier</a> &bull;
   <a href="https://skillsup-workbench-592834219346.europe-west1.run.app">Live Cockpit</a> &bull;
   <a href="https://aroucadi.github.io/claude_skills_up/">Claude Studio</a> &bull;
   <a href="https://aroucadi.github.io/openai_skills_up/">OpenAI Simulator</a>
@@ -58,6 +60,7 @@
 
 | Platform | Problem Solved & Core Mechanism | Stack & Verified Proof |
 | :--- | :--- | :--- |
+| **[`flow-atelier`](https://github.com/aroucadi/flow-atelier)** | Multi-harness engineering delivery flow telemetry, orbital squad constellation, and blame-free coaching dispatch studio. | `Python` &middot; `Antigravity Plugin` &middot; `Claude Code` &middot; `Codex` &middot; **MIT** &middot; [Repository](https://github.com/aroucadi/flow-atelier) |
 | **[`skillsup-workbench`](https://github.com/aroucadi/skillsup-workbench)** | In-browser enterprise AI flight simulator practicing DORA failovers and IAS 38 CapEx FinOps balance-sheet math. | `TypeScript` &middot; `Next.js` &middot; `Cloud Run` &middot; **NVIDIA 100/100 Grade A** &middot; [Live Cockpit](https://skillsup-workbench-592834219346.europe-west1.run.app) |
 | **[`openai_skills_up`](https://github.com/aroucadi/openai_skills_up)** | In-browser adversarial agent flight simulator & guardrail loot drops halting runaway loops and schema drift. | `Vite` &middot; `React` &middot; `Python stdlib` &middot; **NVIDIA 100/100 Grade A** &middot; **MIT** &middot; [Live Cockpit](https://aroucadi.github.io/openai_skills_up/) |
 | **[`claude_skills_up`](https://github.com/aroucadi/claude_skills_up)** | Deterministic AI agent defense skills & interactive combat studio halting rogue tool calls before execution. | `JavaScript` &middot; `OS Hooks` &middot; **341 Tests Passed** &middot; **NVIDIA 100/100 Grade A** &middot; [Live Studio](https://aroucadi.github.io/claude_skills_up/) |
@@ -72,6 +75,7 @@ Every skill adheres strictly to the **Open Agent Skills Standard** (`SKILL.md`, 
 
 | Domain | Repository | Core Mechanism | Deterministic Quality Gate |
 | :--- | :--- | :--- | :--- |
+| **Delivery Flow** | **[`flow-radar`](https://github.com/aroucadi/flow-radar)** | Systemic bottleneck diagnostics, aging WIP gauges, and blame-free coaching interventions | `python tests/test_radar.py` |
 | **Simulation** | **[`openai_skills_up`](https://github.com/aroucadi/openai_skills_up)** | Adversarial agent flight simulator, schema drift & infinite loop governors | `python tests/eval_nvidia_criteria.py` |
 | **Agent Defense** | **[`claude_skills_up`](https://github.com/aroucadi/claude_skills_up)** | Deterministic PreToolUse exit code 2 OS hooks & prompt injection interlocks | `node scripts/smoke-test.mjs` |
 | **Meta-Tool** | **[`skill-forge`](https://github.com/aroucadi/skill-forge)** | Package, lint, and audit agent skills | `python scripts/audit_skill_repo.py` |
